@@ -1,0 +1,12 @@
+select ascii('S') from dual;
+select char_length('shriyash') from dual;
+select concat('hello','world') from dual;
+select lpad('shri',5,'*') from dual;
+select rpad('yash',7,'*') from dual;
+select ltrim('  shriyash') from dual;
+select rtrim('shriyash  ') from dual;
+select initcap('hello world of dms') from dual;
+select lower('SHRIYASH') from dual;
+select upper('shriyash') from dual;
+select replace('shriyash','s','r')from dual;
+select substr('shriyash',1 , 4)from dual;
