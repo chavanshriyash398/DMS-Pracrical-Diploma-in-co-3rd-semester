@@ -1,0 +1,10 @@
+create table emp(id int,d_name varchar(10));
+insert into emp values(1,'co'),(2,'it'),(3,'ce'),(4,'me'),(5,'co');
+create table dept(name varchar(10), id int);
+insert into dept values('shri',1),('yash',2),('raj',3),('sham',4);
+select * from emp inner join dept on emp.id=dept.id;
+select e1.id as emp_id,e2.d_name as department from emp e1,emp e2 where e1.id=e2.id;
+select * from emp LEFT JOIN dept on emp.id=dept.id;
+select * from emp right join dept on emp.id=dept.id;
+select * from emp FULL outer JOIN dept on emp.id=dept.id;
+select * from emp cross join dept;
